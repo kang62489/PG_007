@@ -1,0 +1,6 @@
+# Folders
+.vscode/
+
+# Test data file
+*.abf
+*.tiff
