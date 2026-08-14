@@ -73,6 +73,11 @@ xlim([21.5, 21.7])
 %% Try alignment
 load '2025_06_11-0003 Copy Export.mat'
 load ach.mat
+
+% load '2025_06_11-0013 Copy Export.mat'
+% load ach_06_11_0012.mat
+
+
 % ACh = ACh(1:end-1, :);
 
 spikes_time = c001_Time(idx_rise(2):idx_rise(end-1))-c001_Time(idx_rise(2));
